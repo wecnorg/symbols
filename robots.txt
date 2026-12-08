@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://symbols.wecn.org/sitemap.xml
+Sitemap: https://symbols.wecn.org/sitemap-en.xml
